@@ -99,3 +99,6 @@ bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sel
 1795922100,HYPE,perp,910.21,0.0,0.0,0.0,1
 1795922100,LIT,call,2993.32,0.0,778.55,0.0,1
 1795922100,ZEC,perp,3026.65,0.0,0.0,0.0,1
+1795922100,ETH,put,32889.81,32889.81,286.28,159.46,3
+1795922100,LIT,call,4275.89,0.0,630.15,0.0,4
+1795922100,XAUT,call,0.0,7297.48,0.0,33.68,7
