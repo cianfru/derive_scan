@@ -1,0 +1,4 @@
+bucket_ts,wallet,legs,perp_notional_usd,option_notional_usd,premium_bought_usd,premium_sold_usd,realized_pnl_usd,fees_usd
+1795910400,0x2F01aFC9f9437C4FCB8F2e8612c57BF522BCC81D,1,107.73,0.0,0.0,0.0,0.0,0.0
+1795910400,0x74C3BdAa6f487EcF115B751Bef7B8d64A70067c1,3,469.15,0.0,0.0,0.0,0.0,0.0
+1795910400,0xa28557a5Dbe5E22249b292fD032C5225952A6709,4,576.88,0.0,0.0,0.0,0.0,0.09
