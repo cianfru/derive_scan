@@ -619,3 +619,4 @@ bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sel
 1795965300,US500,call,0.0,73.43,0.0,0.21,1
 1795965300,ZEC,call,0.0,738.17,0.0,9.5,1
 1795965300,ZEC,put,0.0,738.17,0.0,8.0,1
+1795966200,ETH,perp,48.14,0.0,0.0,0.0,1
