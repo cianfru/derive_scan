@@ -123,3 +123,5 @@ bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sel
 1795925700,NVDA,call,745.33,745.36,67.35,11.1,2
 1795925700,US100,perp,0.0,10587.36,0.0,0.0,2
 1795925700,US500,put,10965.57,0.0,42.25,0.0,3
+1795926600,SOL,perp,1159.58,0.0,0.0,0.0,2
+1795927500,BTC,call,17769.64,0.0,414.0,0.0,1
