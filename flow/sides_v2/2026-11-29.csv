@@ -1,0 +1,8 @@
+bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sell_premium_usd,legs
+1795910400,ETH,call,0.0,3288.08,0.0,215.0,2
+1795910400,ETH,perp,1000.57,0.0,0.0,0.0,1
+1795910400,HYPE,call,62737.5,0.0,5002.44,0.0,1
+1795910400,HYPE,perp,43941.61,0.0,0.0,0.0,7
+1795910400,HYPE,put,0.0,62737.5,0.0,2452.44,1
+1795910400,SOL,put,14081.99,0.0,178.0,0.0,2
+1795911300,BTC,put,119062.55,0.0,130.55,0.0,6
