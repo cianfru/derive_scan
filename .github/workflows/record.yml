@@ -121,6 +121,12 @@ jobs:
         working-directory: backend
         run: python publish_site.py --data ../store --site ../site
 
+      - name: Venue price board
+        if: steps.app_data.outcome == 'success' && steps.due.outputs.due == 'true'
+        continue-on-error: true
+        working-directory: backend
+        run: python venues_once.py --out ../store --site ../site
+
       - name: Commit
         id: data_commit
         if: always() && (github.event_name == 'push' || steps.due.outputs.due == 'true' || steps.due.outputs.signals_due == 'true' || steps.due.outputs.history_due == 'true' || steps.due.outputs.flow_due == 'true')

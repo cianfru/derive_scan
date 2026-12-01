@@ -71,6 +71,9 @@ case "${1:-}" in
 
     built=false committed=false
     step publish python publish_site.py --data "$STORE" --site "$SITE" && built=true
+    if [ $built = true ] && [ "$DUE" = true ]; then
+      step venues soft python venues_once.py --out "$STORE" --site "$SITE"
+    fi
     if [ $built = true ]; then step health python3 check_health.py "$SITE/health.json"; fi
     commit() (
       cd "$STORE" || return 1
