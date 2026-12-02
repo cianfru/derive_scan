@@ -65,3 +65,9 @@ ts,feature,value
 1796178600,option_oi_contracts,0.0
 1796178600,perp_basis,0.0
 1796178600,perp_oi_contracts,442797.5
+1796179500,funding_1h,1.25e-05
+1796179500,funding_ann,0.10950000000000001
+1796179500,index_price,0.0734
+1796179500,option_oi_contracts,0.0
+1796179500,perp_basis,0.0
+1796179500,perp_oi_contracts,442797.5
