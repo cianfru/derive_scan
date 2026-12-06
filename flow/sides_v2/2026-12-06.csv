@@ -1,0 +1,3 @@
+bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sell_premium_usd,legs
+1796515200,ETH,call,26557.42,26557.42,881.07,774.04,3
+1796515200,VVV,perp,0.0,618.79,0.0,0.0,1
