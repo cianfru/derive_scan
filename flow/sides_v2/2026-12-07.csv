@@ -1,0 +1,3 @@
+bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sell_premium_usd,legs
+1796601600,HYPE,perp,12480.15,0.0,0.0,0.0,3
+1796601600,ZEC,perp,817.2,0.0,0.0,0.0,1
