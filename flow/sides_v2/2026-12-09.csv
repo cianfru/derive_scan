@@ -1,0 +1,5 @@
+bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sell_premium_usd,legs
+1796774400,ANT,perp,45.85,0.0,0.0,0.0,2
+1796774400,ANT,put,0.0,8411.37,0.0,79.47,4
+1796774400,HYPE,call,0.0,17771.94,0.0,30.4,6
+1796774400,US500,perp,902.5,0.0,0.0,0.0,1
