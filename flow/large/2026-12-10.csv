@@ -1,0 +1,2 @@
+ts,instrument,kind,underlying,direction,amount,price,index_price,notional_usd,premium_usd,wallet,subaccount_id,rfq,realized_pnl
+1796862139201,ETH-20270129-1750-C,option,ETH,sell,50.0,65.0,1502.23405420465,75111.7,3250.0,0x8AF1C2E6170F62c42B89a33a8301618aaB3c4661,118203,0,899.98979861995
