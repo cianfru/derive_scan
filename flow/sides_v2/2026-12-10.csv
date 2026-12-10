@@ -1,3 +1,8 @@
 bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sell_premium_usd,legs
 1796860800,HYPE,perp,4998.18,585.37,0.0,0.0,3
 1796860800,US500,perp,0.0,902.99,0.0,0.0,1
+1796860800,ETH,call,7526.08,7526.08,458.0,288.0,2
+1796860800,ETH,put,0.0,1506.5,0.0,2.5,2
+1796860800,HYPE,perp,0.0,473.38,0.0,0.0,4
+1796860800,PUMP,perp,0.0,625.78,0.0,0.0,2
+1796860800,ZEC,perp,2381.6,0.0,0.0,0.0,3
