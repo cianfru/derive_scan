@@ -1,0 +1,6 @@
+bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sell_premium_usd,legs
+1796947200,ANT,perp,6762.57,0.0,0.0,0.0,2
+1796947200,HYPE,perp,360.94,0.0,0.0,0.0,6
+1796947200,US500,perp,898.97,0.0,0.0,0.0,1
+1796947200,WTI,perp,0.0,2146.86,0.0,0.0,2
+1796947200,ZEC,perp,0.0,97.31,0.0,0.0,1
