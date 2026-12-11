@@ -1206,3 +1206,5 @@ bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sel
 1797009300,SOL,perp,0.0,28889.57,0.0,0.0,2
 1797009300,US500,perp,1093.35,0.0,0.0,0.0,2
 1797009300,WTI,call,0.0,383.1,0.0,6.6,1
+1797009300,ANT,perp,0.0,270.25,0.0,0.0,3
+1797009300,BTC,put,466.99,466.99,12.11,26.86,2
