@@ -303,3 +303,4 @@ bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sel
 1797064200,HYPE,put,0.0,2033.06,0.0,38.08,1
 1797064200,PUMP,perp,0.0,814.45,0.0,0.0,2
 1797064200,US500,perp,0.0,900.22,0.0,0.0,1
+1797065100,BTC,put,0.0,23738.51,0.0,48.58,4
