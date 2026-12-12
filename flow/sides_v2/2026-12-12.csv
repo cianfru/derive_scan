@@ -649,3 +649,5 @@ bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sel
 1797102900,ETH,put,657.96,0.0,5.31,0.0,1
 1797102900,HYPE,perp,0.0,675.22,0.0,0.0,2
 1797102900,WTI,perp,1100.65,0.0,0.0,0.0,2
+1797103800,ETH,call,0.0,146433.73,0.0,446.98,12
+1797103800,HYPE,perp,0.0,735.26,0.0,0.0,3
