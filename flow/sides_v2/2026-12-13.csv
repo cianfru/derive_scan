@@ -42,3 +42,7 @@ bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sel
 1797122700,VVV,perp,248.89,0.0,0.0,0.0,1
 1797123600,US500,perp,0.0,900.19,0.0,0.0,1
 1797123600,VVV,perp,44.99,0.0,0.0,0.0,2
+1797123600,HYPE,perp,4997.57,9994.45,0.0,0.0,7
+1797123600,NVDA,perp,0.0,1570.43,0.0,0.0,3
+1797123600,SOL,put,0.0,1146.99,0.0,10.0,1
+1797124500,HYPE,perp,0.0,75.41,0.0,0.0,2
