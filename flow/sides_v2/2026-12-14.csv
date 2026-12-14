@@ -1,0 +1,4 @@
+bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sell_premium_usd,legs
+1797206400,ETH,perp,3252.78,0.0,0.0,0.0,2
+1797206400,VVV,perp,200.37,0.0,0.0,0.0,1
+1797206400,ZEC,perp,93.99,0.0,0.0,0.0,1
