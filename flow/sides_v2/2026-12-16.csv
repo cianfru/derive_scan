@@ -1,0 +1,5 @@
+bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sell_premium_usd,legs
+1797379200,BTC,call,52205.53,0.0,1704.8,0.0,2
+1797379200,SOL,perp,0.0,785.72,0.0,0.0,1
+1797379200,US500,perp,14657.97,0.0,0.0,0.0,7
+1797379200,XAUT,perp,0.0,3276.62,0.0,0.0,1
