@@ -6,3 +6,10 @@ ts,feature,value
 1797638400,pc_oi_ratio,0.0
 1797638400,perp_basis,0.0006689198704407749
 1797638400,perp_oi_contracts,2.356
+1797639300,funding_1h,6.25e-06
+1797639300,funding_ann,0.05475000000000001
+1797639300,index_price,284.23
+1797639300,option_oi_contracts,1.0
+1797639300,pc_oi_ratio,0.0
+1797639300,perp_basis,0.0
+1797639300,perp_oi_contracts,2.356
