@@ -1,0 +1,5 @@
+bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sell_premium_usd,legs
+1797724800,ETH,call,140686.87,140686.87,7203.0,7221.0,6
+1797724800,ETH,perp,0.0,2107.59,0.0,0.0,2
+1797724800,LIT,perp,0.0,279.54,0.0,0.0,4
+1797724800,PUMP,perp,59.32,28.86,0.0,0.0,4
