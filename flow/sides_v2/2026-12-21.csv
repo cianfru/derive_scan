@@ -1,0 +1,5 @@
+bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sell_premium_usd,legs
+1797811200,ETH,perp,229.59,229.5,0.0,0.0,2
+1797811200,XAUT,call,48885.11,18399.65,742.81,318.53,5
+1797811200,XAUT,perp,9092.44,17661.23,0.0,0.0,8
+1797811200,XAUT,put,36801.9,17779.93,3266.37,1892.21,5
