@@ -666,3 +666,7 @@ bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sel
 1798026300,ZEC,perp,99.98,0.0,0.0,0.0,1
 1798027200,DRV,perp,615.2,0.0,0.0,0.0,1
 1798027200,NVDA,perp,135.8,0.0,0.0,0.0,1
+1798027200,BTC,call,0.0,146.91,0.0,10.84,1
+1798027200,NVDA,perp,616.74,0.0,0.0,0.0,4
+1798027200,ZEC,call,1284.94,0.0,30.61,0.0,2
+1798028100,ZEC,call,3221.46,3221.46,21.3,22.5,3
