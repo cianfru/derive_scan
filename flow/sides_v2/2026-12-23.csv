@@ -374,3 +374,6 @@ bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sel
 1798005600,ETH,put,2220.26,0.0,28.6,0.0,2
 1798005600,PUMP,perp,0.0,633.6,0.0,0.0,1
 1798005600,ZEC,call,71.19,71.19,1.57,0.13,2
+1798005600,ETH,call,1049.14,0.0,29.81,0.0,1
+1798005600,ETH,perp,0.0,1999.46,0.0,0.0,2
+1798005600,ETH,put,1049.14,0.0,21.39,0.0,1
