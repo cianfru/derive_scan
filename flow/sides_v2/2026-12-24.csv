@@ -1,0 +1,5 @@
+bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sell_premium_usd,legs
+1798070400,PUMP,call,823.51,823.51,70.8,79.06,2
+1798070400,PUMP,perp,0.0,958.96,0.0,0.0,2
+1798070400,US500,call,4063.52,0.0,66.16,0.0,2
+1798070400,ZEC,call,3414.68,0.0,406.88,0.0,3
