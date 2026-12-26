@@ -779,3 +779,6 @@ bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sel
 1798309800,HYPE,put,0.0,70.1,0.0,3.46,1
 1798309800,NVDA,perp,20978.64,0.0,0.0,0.0,4
 1798309800,WTI,perp,0.0,40.7,0.0,0.0,1
+1798310700,HYPE,perp,1050.86,0.0,0.0,0.0,1
+1798311600,ETH,perp,1.58,0.0,0.0,0.0,1
+1798311600,LIT,put,1072.55,0.0,162.12,0.0,1
