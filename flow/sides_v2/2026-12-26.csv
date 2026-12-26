@@ -527,3 +527,6 @@ bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sel
 1798283700,VVV,perp,0.0,130.61,0.0,0.0,4
 1798283700,VVV,put,0.0,32.68,0.0,1.52,1
 1798284600,ANT,perp,39.71,39.71,0.0,0.0,4
+1798284600,ANT,put,0.0,8825.51,0.0,23.5,1
+1798284600,ETH,perp,0.0,1000.63,0.0,0.0,1
+1798285500,HYPE,perp,0.0,3254.33,0.0,0.0,1
