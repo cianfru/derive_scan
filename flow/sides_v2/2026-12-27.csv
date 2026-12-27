@@ -18,3 +18,6 @@ bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sel
 1798331400,LIT,put,1110.83,0.0,219.24,0.0,1
 1798331400,ZEC,perp,0.0,96.68,0.0,0.0,1
 1798331400,ZEC,put,2576.09,0.0,888.32,0.0,2
+1798331400,HYPE,perp,0.0,1870.15,0.0,0.0,3
+1798331400,PUMP,perp,0.0,87.59,0.0,0.0,1
+1798331400,ZEC,perp,0.0,193.27,0.0,0.0,2
