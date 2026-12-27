@@ -78,3 +78,5 @@ bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sel
 1798338600,NVDA,call,0.0,19733.97,0.0,1626.8,2
 1798338600,US500,perp,1804.88,0.0,0.0,0.0,2
 1798339500,HYPE,perp,10339.38,0.0,0.0,0.0,5
+1798339500,US500,perp,1804.79,0.0,0.0,0.0,2
+1798339500,VVV,perp,65.31,0.0,0.0,0.0,2
