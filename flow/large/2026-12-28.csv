@@ -1,0 +1,2 @@
+ts,instrument,kind,underlying,direction,amount,price,index_price,notional_usd,premium_usd,wallet,subaccount_id,rfq,realized_pnl
+1798416746475,ZEC-20270108-900-C,option,ZEC,sell,100.0,24.479317079628,787.943204960558,78794.32,2447.93,0x5Db201AE15f9702f0a0Ff9F00b8c1c18355373d0,74902,1,0.0
