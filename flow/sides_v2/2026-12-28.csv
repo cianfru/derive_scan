@@ -1,0 +1,5 @@
+bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sell_premium_usd,legs
+1798416000,BTC,perp,9991.53,0.0,0.0,0.0,2
+1798416000,ETH,perp,0.0,2955.77,0.0,0.0,3
+1798416000,HYPE,perp,14996.99,0.0,0.0,0.0,5
+1798416000,SOL,perp,0.0,30.3,0.0,0.0,1
