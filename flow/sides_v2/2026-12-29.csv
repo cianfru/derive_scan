@@ -154,3 +154,6 @@ bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sel
 1798512300,XAUT,put,0.0,359204.47,0.0,5400.0,1
 1798513200,ETH,perp,1000.64,0.0,0.0,0.0,1
 1798513200,HYPE,put,0.0,689.74,0.0,21.5,1
+1798513200,BTC,perp,94961.23,0.0,0.0,0.0,31
+1798513200,ZEC,put,1318.31,1318.31,32.64,1.92,2
+1798514100,HYPE,perp,70.49,0.0,0.0,0.0,1
