@@ -1,0 +1,7 @@
+bucket_ts,underlying,kind,buy_notional_usd,sell_notional_usd,buy_premium_usd,sell_premium_usd,legs
+1798588800,ANT,perp,1969.13,0.0,0.0,0.0,1
+1798588800,BTC,call,0.0,4807.6,0.0,165.18,1
+1798588800,BTC,put,4807.6,4807.6,288.22,145.97,2
+1798588800,HYPE,call,6932.48,0.0,51.36,0.0,1
+1798588800,HYPE,put,3303.27,3303.27,161.16,164.73,2
+1798588800,SOL,perp,0.0,29.72,0.0,0.0,1
